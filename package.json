@@ -1,0 +1,40 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "battery-health",
+  "title": "Battery Health",
+  "description": "Battery health and status for Windows laptops",
+  "icon": "icon.png",
+  "author": "local",
+  "platforms": [
+    "Windows"
+  ],
+  "categories": [
+    "System"
+  ],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "index",
+      "title": "Show Battery Health",
+      "description": "Charge, health, cycle count and power draw",
+      "mode": "view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^2.15.1"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^2.2.0",
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.2",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "build": "ray build",
+    "dev": "ray develop",
+    "format": "prettier --write src test",
+    "lint": "eslint src test && prettier --check src test",
+    "test": "node --test test/battery.test.ts",
+    "typecheck": "tsc --noEmit"
+  }
+}
